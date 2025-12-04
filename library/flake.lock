@@ -1,0 +1,22 @@
+{
+  "nodes": {
+    "root": {
+      "inputs": {
+        "subflake": "subflake"
+      }
+    },
+    "subflake": {
+      "locked": {
+        "path": "./subflake",
+        "type": "path"
+      },
+      "original": {
+        "path": "./subflake",
+        "type": "path"
+      },
+      "parent": []
+    }
+  },
+  "root": "root",
+  "version": 7
+}

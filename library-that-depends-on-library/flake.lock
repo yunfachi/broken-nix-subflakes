@@ -1,0 +1,39 @@
+{
+  "nodes": {
+    "library": {
+      "inputs": {
+        "subflake": "subflake"
+      },
+      "locked": {
+        "lastModified": 1764845831,
+        "narHash": "sha256-NQD/2Dzi7RlAsKHJxG2DtOrxO/UiycWCe7SwsDg2mj8=",
+        "path": "/home/yunfachi/files/desktop/git/subflakes_broken/library",
+        "type": "path"
+      },
+      "original": {
+        "path": "/home/yunfachi/files/desktop/git/subflakes_broken/library",
+        "type": "path"
+      }
+    },
+    "root": {
+      "inputs": {
+        "library": "library"
+      }
+    },
+    "subflake": {
+      "locked": {
+        "path": "./subflake",
+        "type": "path"
+      },
+      "original": {
+        "path": "./subflake",
+        "type": "path"
+      },
+      "parent": [
+        "library"
+      ]
+    }
+  },
+  "root": "root",
+  "version": 7
+}
